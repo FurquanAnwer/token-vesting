@@ -5,7 +5,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-vault = "DSDiJgeN9zCHfezcEq84f92BAhFrCtCv9iHf3gdfc1td"
+vesting = "DSDiJgeN9zCHfezcEq84f92BAhFrCtCv9iHf3gdfc1td"
 
 [registry]
 url = "https://api.apr.dev"
